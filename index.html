@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quản lý con nợ</title>
+  <link rel="stylesheet" href="styles.css">
+  </head>
+<body>
+  <div class="container">
+    <h1>Web đòi nợ - Quản lý con nợ</h1>
+
+    <form id="debtor-form">
+      <div class="row">
+        <label>Tên con nợ</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="row">
+        <label>Số tiền thiếu (VNĐ)</label>
+        <input type="number" id="amount" min="0" step="1" required>
+      </div>
+      <div class="row">
+        <label>Thiếu vì (mô tả)</label>
+        <input type="text" id="reason">
+      </div>
+      <div class="row">
+        <label>Thời gian thiếu</label>
+        <input type="date" id="date">
+      </div>
+      <div class="actions">
+        <button type="submit">Thêm / Lưu</button>
+        <button type="button" id="cancel-edit" class="hidden">Hủy sửa</button>
+      </div>
+    </form>
+
+    <h2>Danh sách con nợ</h2>
+    <table id="debtor-table">
+      <thead>
+        <tr>
+          <th>Tên</th>
+          <th>Số tiền (VNĐ)</th>
+          <th>Thiếu vì</th>
+          <th>Thời gian</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
